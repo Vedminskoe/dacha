@@ -117,6 +117,7 @@ a{text-decoration:none;color:inherit}
 }
 .hero__overlay .hero__script--white{color:#F1EBDA;text-shadow:none}
 .hero__overlay .hero__lead--white{color:#F1EBDA;text-shadow:none}
+.lead-mob{display:none}
 .hero__title{font-size:clamp(52px,10vw,124px);text-transform:uppercase;color:#F1EBDA;text-shadow:0 2px 22px rgba(30,32,20,.55),0 0 50px rgba(30,32,20,.35)}
 .hero__script{
   font-family:'Coventry','Alistair Signature',cursive;
@@ -377,6 +378,9 @@ footer .f-author{display:block;margin-top:12px;font-size:12px;color:#8E8D72;lett
   .grid-gallery{column-count:2}
 }
 @media(max-width:600px){
+  .nav__logo{white-space:nowrap;font-size:14px;letter-spacing:.12em}
+  .lead-pc{display:none}
+  .lead-mob{display:inline}
   .contacts__phones .phone-item{display:block}
   .contacts__phones .phone-sep{display:none}
   .collage{column-count:1}
@@ -410,7 +414,7 @@ footer .f-author{display:block;margin-top:12px;font-size:12px;color:#8E8D72;lett
   <div class="hero__overlay">
     <h1 class="hero__title serif">Продаётся дача</h1>
     <div class="hero__script hero__script--white">с видом на лес и речку</div>
-    <p class="hero__lead hero__lead--white">Уютный кирпичный дом с баней в тихом СНТ. Место, чтобы дышать полной грудью, встречать рассветы на террасе и слушать тишину.</p>
+    <p class="hero__lead hero__lead--white"><span class="lead-pc">Уютный кирпичный дом с баней в тихом СНТ. Место, чтобы дышать полной грудью, встречать рассветы на террасе и слушать тишину.</span><span class="lead-mob">Уютный кирпичный домик с баней.<br>Место, чтобы дышать полной грудью, встречать рассветы на террасе и слушать тишину.</span></p>
     <a class="btn-pill btn-pill--pulse hero__cta js-contact" href="#contactModal">Купить</a>
   </div>
 </section>
